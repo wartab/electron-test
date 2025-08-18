@@ -3,8 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <title>Electron-Test</title>
+    <style>
+        pre {
+            border: 1px solid black;
+            padding: 10px;
+        }
+    </style>
 </head>
 <body>
+<h1>Test</h1>
 
+<p>
+    <button type="button">Start update</button>
+</p>
+
+<pre>
+
+</pre>
+
+<script>
+const $pre = document.querySelector("pre");
+const $button = document.querySelector("button");
+
+$button.addEventListener("click", () => {
+    electronCtx.send("request-update");
+});
+
+electronCtx.receive("electron-updater", data => {
+    const now = new Date();
+
+    $pre.textContent += now.toJSON() + ": " + JSON.stringify(data, null, 4) + "\n\n";
+});
+</script>
 </body>
 </html>
