@@ -1,0 +1,53 @@
+{
+    "name": "electron-test",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "build": "electron-builder"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/horussoftware/falco3_4.git"
+    },
+    "author": {
+        "name": "Horus Software",
+        "email": "info@horus-software.be",
+        "url": "https://www.horus-software.be"
+    },
+    "private": true,
+    "dependencies": {
+        "electron-updater": "6.6.2"
+    },
+    "devDependencies": {
+        "electron": "32.3.3",
+        "electron-builder": "26.0.12"
+    },
+    "build": {
+        "appId": "be.horus-software.mobile",
+        "productName": "Falco",
+        "asar": true,
+        "files": [
+            "**/*"
+        ],
+        "copyright": "(C) 2024 Horus Software sa",
+        "win": {
+            "target": [
+                {
+                    "target": "nsis-web",
+                    "arch": [
+                        "x64"
+                    ]
+                }
+            ]
+        },
+        "nsis": {
+            "oneClick": true,
+            "perMachine": false,
+            "allowElevation": false,
+            "allowToChangeInstallationDirectory": false,
+            "artifactName": "InstallFalco.exe",
+            "createDesktopShortcut": "always"
+        }
+    }
+}
