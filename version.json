@@ -1,0 +1,17 @@
+[
+  {
+    "version": "3",
+    "minWindowsVersion": "12.0.0",
+    "url": "https://github.com/wartab/electron-test/releases/download/v3.0.0"
+  },
+  {
+    "version": "2",
+    "minWindowsVersion": "12.0.0",
+    "url": "https://github.com/wartab/electron-test/releases/download/v2.0.0"
+  },
+  {
+    "version": "1",
+    "minWindowsVersion": "10.0.0",
+    "url": "https://github.com/wartab/electron-test/releases/download/v1.0.0"
+  }
+]

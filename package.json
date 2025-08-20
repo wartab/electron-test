@@ -1,6 +1,6 @@
 {
     "name": "electron-test",
-    "version": "3.0.0",
+    "version": "1.0.0",
     "description": "",
     "main": "index.js",
     "scripts": {
@@ -29,6 +29,12 @@
         "asar": true,
         "files": [
             "**/*"
+        ],
+        "extraResources": [
+            {
+                "from": "version.json",
+                "to": "version.json"
+            }
         ],
         "copyright": "(C) 2024 Horus Software sa",
         "win": {
