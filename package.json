@@ -1,6 +1,6 @@
 {
     "name": "electron-test",
-    "version": "3.0.0",
+    "version": "1.0.0",
     "description": "",
     "main": "index.js",
     "scripts": {
@@ -41,6 +41,20 @@
                 }
             ]
         },
+        "publish": [
+            {
+                "provider": "github",
+                "repo": "electron-test",
+                "owner": "wartab",
+                "channel": "v3.0.0"
+            },
+            {
+                "provider": "github",
+                "repo": "electron-test",
+                "owner": "wartab",
+                "channel": "v2.0.0"
+            }
+        ],
         "nsis": {
             "oneClick": true,
             "perMachine": false,

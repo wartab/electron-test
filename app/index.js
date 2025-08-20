@@ -72,6 +72,12 @@ function registerAutoUpdater() {
             return;
         }
 
+        if (incompatibleVersion ===  3) {
+            autoUpdater.channel = "v2";
+        } else {
+            autoUpdater.channel = "v3";
+        }
+
         try {
             autoUpdater.downloadUpdate().catch(e => {
                 ipcSend("electron-updater", {type: "error", data: e});
